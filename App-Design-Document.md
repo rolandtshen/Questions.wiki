@@ -40,18 +40,29 @@ Users will have the ability to create new questions, answer existing ones, and u
 * Profile: People can set a profile picture, and has some basic information stored on there, including the amount of questions answered and amount of upvotes.
 
 #### External services
-* [list which APIs or external services will your app use?]
+* IQKeyboardManager
+* Chameleon Framework
+* Parse
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Questions
+  * Ask
+  * Profile
+  
 * View Controllers
-  * [list all view controllers you will need]
-* Other Classes
-  * [list any other classes you will need]
+  * QuestionsViewController
+  * AskViewController
+  * ProfileViewController
 
-#### Data models
-* [list all Parse data models your app will need]
+* Other Classes
+  * QuestionCell
+  * Profile
+
+#### Parse Data models
+* Question
+* Vote
+* User
 
 [Back to top ^](#)
 
