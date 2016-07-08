@@ -43,6 +43,7 @@ Users will have the ability to create new questions, answer existing ones, and u
 * IQKeyboardManager
 * Chameleon Framework
 * Parse
+* Google Maps or Core Location
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -72,25 +73,37 @@ Users will have the ability to create new questions, answer existing ones, and u
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your app_
-* [goals for the week]
+_planning your app_
+* Have wireframes and basic design structure done
+* Setup Parse server
+* Start creating storyboards
+* Begin code
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* App should be functional w/o Parse
+* Implement location services 
+* Continue tidying up UI
 
 #### Week 3
-* [goals for the week]
+* Connect app to Parse
+* Get login/signup to work
+* Everything should be online now
+* Continue UI
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
-
+* Main features all done
+* Make timeline, asking questions, and profile work perfectly
+* Continue UI
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Focus on making UI look good
+* Add lots of images
+* Create app icon
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Same as week 5
+* Finish everything and submit app
 
 [Back to top ^](#)
