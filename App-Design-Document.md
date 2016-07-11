@@ -20,10 +20,10 @@
 ### App Design
 
 #### Objective
-Give people a way to ask and answer questions in the current town that they’re in
+Give people a way to ask and answer questions in the current town that they’re in. People who answer questions will be rewarded with points added to their profiles.
 
 #### Audience
-Anyone, whether it be students, tourists, people looking to answer questions for fun, etc.
+There is a broad spectrum of people who could use the app, and it includes people looking for places to eat, trying to find new friends, looking for a jogging partner, etc. People can also post listings on their items for sale to a local audience.
 
 #### Experience
 Users will have the ability to create new questions, answer existing ones, and upvote/downvote existing questions. All content on the service will only be visible to people who are currently in the same place, making the content more relevant.
