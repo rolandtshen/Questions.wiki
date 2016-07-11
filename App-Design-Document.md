@@ -20,7 +20,7 @@
 ### App Design
 
 #### Objective
-Give people a way to ask and answer questions in the (town/mile radius) they’re in
+Give people a way to ask and answer questions in the current town that they’re in
 
 #### Audience
 Anyone, whether it be students, tourists, people looking to answer questions for fun, etc.
