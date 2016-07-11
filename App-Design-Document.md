@@ -55,7 +55,7 @@ Users will have the ability to create new questions, answer existing ones, and u
   * QuestionsViewController
   * AskViewController
   * ProfileViewController
-  * MessagesViewController
+  * FriendsViewController
 
 * Models
   * Question
