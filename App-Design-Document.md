@@ -95,15 +95,12 @@ _finishing a usable build_
 * Main features all done
 * Make timeline, asking questions, and profile work perfectly
 * Continue UI
+
 #### Week 5
 _starting the polish_
 * Focus on making UI look good
 * Add lots of images
 * Create app icon
-
-#### Week 6
-_submitting to the App Store_
-* Same as week 5
 * Finish everything and submit app
 
 [Back to top ^](#)
