@@ -48,8 +48,7 @@ Users will have the ability to create new questions, answer existing ones, and u
 #### Views, View Controllers, and other Classes
 * Views
   * QuestionCell
-  * Ask
-  * Profile
+  * ProfileView
   
 * View Controllers
   * QuestionsViewController
@@ -59,6 +58,7 @@ Users will have the ability to create new questions, answer existing ones, and u
 
 * Models
   * Question
+  * Profile
 
 #### Parse Data models
 * Question
