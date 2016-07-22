@@ -75,8 +75,8 @@ Users will have the ability to create new questions, answer existing ones, and u
 #### Week 1
 _planning your app_
 * Have wireframes and basic design structure done
-* Setup Parse server
-* Start creating storyboards
+* Get location timeline done
+* Begin basic UI
 * Begin code
 
 #### Week 2
