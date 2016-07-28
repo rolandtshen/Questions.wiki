@@ -102,6 +102,7 @@ _starting the polish_
 * Work on onboarding/tutorials
 * Create progress HUD for posting stuff
 * Create app icon
+* Do error handling
 * Finish everything and submit app
 
 [Back to top ^](#)
