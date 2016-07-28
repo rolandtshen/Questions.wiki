@@ -79,27 +79,28 @@ _planning your app_
 * Begin basic UI
 * Begin code
 
+Finished timeline with location querying
+
 #### Week 2
 _finishing a usable build_
 * App should be functional w/o Parse
 * Implement location services 
 * Continue tidying up UI
 
+Got replies working and custom cells/tableview headers
+
 #### Week 3
-* Connect app to Parse
-* Get login/signup to work
-* Everything should be online now
+* Work on chat feature, get it finished by end of the week
 * Continue UI
 
 #### Week 4
-* Main features all done
-* Make timeline, asking questions, and profile work perfectly
+* Start and finish user profile
 * Continue UI
 
 #### Week 5
 _starting the polish_
-* Focus on making UI look good
-* Add lots of images
+* Work on onboarding/tutorials
+* Create progress HUD for posting stuff
 * Create app icon
 * Finish everything and submit app
 
